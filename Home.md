@@ -7,6 +7,7 @@ The documentation can be found [here](http://sigal.saimon.org/en/latest/). The a
 - [web app to edit titles and descriptions](https://framagit.org/Glandos/sigal-admin)
 - [Docker image](https://github.com/remche/docker-sigal/)
 - [153957-theme](https://github.com/153957/153957-theme/)
+- [Justified Light Theme](https://github.com/krylovsk/sigal-justlight)
 
 ## Articles about Sigal
 
