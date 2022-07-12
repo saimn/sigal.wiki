@@ -8,6 +8,7 @@ The documentation can be found [here](http://sigal.saimon.org/en/latest/). The a
 - [Docker image](https://github.com/remche/docker-sigal/)
 - [153957-theme](https://github.com/153957/153957-theme/)
 - [Justified Light Theme](https://github.com/krylovsk/sigal-justlight)
+  - [Variant](https://github.com/noblueskydropfiles/sigal-justlight) by @noblueskydropfiles (see #467)
 
 ## Articles about Sigal
 
